@@ -1,35 +1,104 @@
-# Hi there! 👋 I'm a Data Engineer
-I build data pipelines, automate workflows, and help teams make faster decisions using data.
-My work is a mix of engineering, problem-solving, and simplifying complex systems.
-I’m always learning something new and enjoy working on projects that have real impact.
+<h1 align="center">Hi, I'm Deepti 👋</h1>
+<h3 align="center">Snowflake Data Engineer · I build real data pipelines and Gen AI apps, and share every one on YouTube</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/@DeeptiBuilds"><img src="https://img.shields.io/badge/YouTube-@DeeptiBuilds-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube @DeeptiBuilds"/></a>
+  <a href="https://www.linkedin.com/in/deeptiagrawal29"><img src="https://img.shields.io/badge/LinkedIn-Deepti%20Agrawal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@deepti.agl2912"><img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+</p>
+
+I'm a Data Engineer at KPMG India, working mostly on **Snowflake**. On my channel **DeeptiBuilds** I take one real problem every week, build it end to end, and put the code here so you can clone it and run it yourself.
+
+- ❄️ **Snowflake data engineering:** Snowpipe, Streams and Tasks, Dynamic Tables, SCD2 MERGE, Data Vault 2.0, dbt on Snowflake, DCM and CI/CD
+- 🤖 **Gen AI in Snowflake:** Cortex AI functions, Cortex Search (RAG), Cortex Analyst, Cortex Agents, MCP, AI observability
+- 🛠️ **Every repo here comes with** setup steps, an architecture diagram and a video walkthrough
 
 ---
 
-### 🌿**Fun Facts About Me**
-- 🚴‍♂️ **Fitness Enthusiast:** I love long cycle rides, running marathons and staying active.  
-- 🎧 **Event Host:** From professional to personal events, I’ve hosted them all!  
-- ❤️ **Volunteer:** I dedicate my spare time to NGOs to make a difference.
+### 🚀 Featured builds
+
+| Project | What it is | Video |
+|---|---|---|
+| [Streams vs Dynamic Tables](https://github.com/deept-agl/streams_vs_dynamictables) | One CDC pipeline built twice in Snowflake, then compared row by row | [▶️ Watch](https://youtu.be/ABygqxS-Egw) |
+| [S3 → Snowpipe auto-ingest](https://github.com/deept-agl/s3_automated_snowpipe_ingestion_snowflake) | Event-driven loading from Amazon S3 into Snowflake | [▶️ Watch](https://youtu.be/y021hdT58LU) |
+| [dbt on Snowflake](https://github.com/deept-agl/dbt-on-snowflake) | A dbt project built from zero inside Snowflake | [▶️ Watch](https://youtu.be/U6aLYDri1Qs) |
+| [Data Vault 2.0 for banking](https://github.com/deept-agl/Banking_DataVault_2.0_Snowflake) | Hubs, links and satellites on a banking model | [▶️ Watch](https://youtu.be/KzJFvkrr9To) |
+| [Jira MCP root-cause agent](https://github.com/deept-agl/Jira_Bug_Analysis_MCP_to_Snowflake) | Cortex Agent + MCP that investigates Jira bugs in the data | [▶️ Watch](https://youtu.be/Jmps53113Ug) |
+| [Claims document intelligence](https://github.com/deept-agl/Claims_Document_Intelligence_Snowflake) | Healthcare claims checked with Cortex Agents and AI functions | [▶️ Watch](https://youtu.be/rNZxE3inRpc) |
+
+👉 [All repositories](https://github.com/deept-agl?tab=repositories)
 
 ---
 
-### ✍️**Recent Blogs**
-   - Medium
-      - [13 Practical Steps to Build a Data Quality Framework in Snowflake❄️](https://medium.com/@deepti.agl2912/13-practical-steps-to-build-a-data-quality-framework-in-snowflake-%EF%B8%8F-e6edbc272142?sharedUserId=deepti.agl2912)
-      - [5 Common Mistakes in Data Modeling for OLAP Systems — And How to Fix Them(The Simple Way)](https://medium.com/@deepti.agl2912/5-common-mistakes-in-data-modeling-for-olap-systems-and-how-to-fix-them-the-simple-way-da136faabe58)
-      - [Spark vs Hadoop: Why Spark Took the Lead](https://medium.com/@deepti.agl2912/spark-vs-hadoop-why-spark-took-the-lead-11362a35ea1c)
-     - [Everyday Data Engineering Use Cases](https://medium.com/@deepti.agl2912/everyday-data-engineering-use-cases-in-snowflake-1c25ef7dcef9)
-     - [Cracking Snowpro Advanced Architect and Data Engineer Exams](https://medium.com/@deepti.agl2912/cracking-snowpro-advanced-my-journey-through-snowflake-architect-and-data-engineer-6268c1995771)
-     - [Time Series Forecasting in Snowflake Notebook](https://medium.com/@deepti.agl2912/time-series-forecasting-end-to-end-using-snowpark-ml-in-snowflake-notebooks-9c07bc9b63ee)
+### 📺 Latest on YouTube
+<!-- YOUTUBE:START -->
+- [Snowflake Tutorial for Beginners: SnowPro Core + Interview Basics | Fundamentals #01](https://www.youtube.com/watch?v=AdlN2untsZo)
+- [What's New in Snowflake: 15 Features Explained in 15 Minutes](https://www.youtube.com/watch?v=G_Po-hU7uOo)
+- [Dynamic Tables or Streams? Same Pipeline, Built Twice](https://www.youtube.com/watch?v=ABygqxS-Egw)
+- [S3 to Snowflake Snowpipe Ingestion: Build it in minutes](https://www.youtube.com/watch?v=y021hdT58LU)
+- [Build a dbt Project from Zero Inside Snowflake: Step-by-Step](https://www.youtube.com/watch?v=U6aLYDri1Qs)
+<!-- YOUTUBE:END -->
+
+### ✍️ Latest on Medium
+<!-- MEDIUM:START -->
+- [Snowflake New Features 2026: What's GA vs Preview](https://medium.com/@deepti.agl2912/snowflake-new-features-2026-whats-ga-vs-preview-f89c5fc327d5)
+- [Snowflake MCP: The Enterprise Gateway for AI Agents](https://medium.com/@deepti.agl2912/snowflake-mcp-the-enterprise-gateway-for-ai-agents-d3b5e13335eb)
+- [Cortex Analyst, Search or Agent?](https://medium.com/@deepti.agl2912/cortex-analyst-search-or-agent-e7702f6776a9)
+- [13 Practical Steps to Build a Data Quality Framework in Snowflake](https://medium.com/@deepti.agl2912/13-practical-steps-to-build-a-data-quality-framework-in-snowflake-%EF%B8%8F-e6edbc272142)
+- [5 Common Mistakes in Data Modeling for OLAP Systems, and How to Fix Them](https://medium.com/@deepti.agl2912/5-common-mistakes-in-data-modeling-for-olap-systems-and-how-to-fix-them-the-simple-way-da136faabe58)
+<!-- MEDIUM:END -->
+
+<sub>Both lists update themselves every day.</sub>
 
 ---
 
-### 🎓**Certifications and Courses**
-  - [Databricks Certified Data Engineer Associate](https://credentials.databricks.com/8fda2ff0-0377-4999-a729-aa00c9e14606#acc.me3fdzqG)
-  - [Snowflake Certified Data Engineer](https://achieve.snowflake.com/c889f52d-bff8-45a3-9806-01ed87b2bbf3#acc.tHzjCo8S)
-  - [Snowflake Certified Data Architect](https://achieve.snowflake.com/4a878305-339a-4c4f-b7b7-1d0e14685e98#acc.y4sewdSg)
-  - [SnowPro Core Professional](https://achieve.snowflake.com/825edf70-2cf2-49de-a59e-237c328e2499#acc.jeZRixsU)
+### 🧰 Tech stack
+
+**Data platform**<br/>
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+
+**Gen AI**<br/>
+![Snowflake Cortex](https://img.shields.io/badge/Snowflake%20Cortex-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Cloud**<br/>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![AWS Glue](https://img.shields.io/badge/AWS%20Glue-8C4FFF?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+**Languages and tools**<br/>
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
 ---
 
-🌟 **Let’s connect and build amazing things together!** 🚀
+### 📊 GitHub stats
 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=deept-agl&show_icons=true&hide_border=true&count_private=true&hide_rank=true&hide=stars,issues,contribs&theme=transparent&title_color=29B5E8&icon_color=29B5E8" alt="Deepti's GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deept-agl&layout=compact&hide_border=true&theme=transparent&title_color=29B5E8&langs_count=6&size_weight=0.3&count_weight=0.7&hide=html,css,javascript" alt="Top languages"/>
+</p>
+
+---
+
+### 🌿 Away from the keyboard
+
+🚴 Long cycle rides and marathons · 🎤 I host events · ❤️ I volunteer with NGOs
+
+<p align="center"><b>New build every Friday on <a href="https://www.youtube.com/@DeeptiBuilds">YouTube @DeeptiBuilds</a>. Come say hi on <a href="https://www.linkedin.com/in/deeptiagrawal29">LinkedIn</a>.</b></p>
+
+<!-- Keywords: Snowflake data engineer, Snowflake tutorial, Snowflake projects, Snowflake Cortex, Gen AI in Snowflake, dbt Snowflake, Snowpipe, Dynamic Tables, Data Vault 2.0, data engineering portfolio, DeeptiBuilds -->
