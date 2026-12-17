@@ -41,11 +41,11 @@ I'm a Data Engineer at KPMG India, working mostly on **Snowflake**. On my channe
 
 ### ✍️ Latest on Medium
 <!-- MEDIUM:START -->
-- [Snowflake New Features 2026: What's GA vs Preview](https://medium.com/@deepti.agl2912/snowflake-new-features-2026-whats-ga-vs-preview-f89c5fc327d5)
-- [Snowflake MCP: The Enterprise Gateway for AI Agents](https://medium.com/@deepti.agl2912/snowflake-mcp-the-enterprise-gateway-for-ai-agents-d3b5e13335eb)
-- [Cortex Analyst, Search or Agent?](https://medium.com/@deepti.agl2912/cortex-analyst-search-or-agent-e7702f6776a9)
-- [13 Practical Steps to Build a Data Quality Framework in Snowflake](https://medium.com/@deepti.agl2912/13-practical-steps-to-build-a-data-quality-framework-in-snowflake-%EF%B8%8F-e6edbc272142)
-- [5 Common Mistakes in Data Modeling for OLAP Systems, and How to Fix Them](https://medium.com/@deepti.agl2912/5-common-mistakes-in-data-modeling-for-olap-systems-and-how-to-fix-them-the-simple-way-da136faabe58)
+- [Snowflake New Features 2026: What’s GA vs Preview](https://medium.com/@deepti.agl2912/snowflake-new-features-2026-whats-ga-vs-preview-f89c5fc327d5?source=rss-abd297954d5f------2)
+- [Snowflake MCP: The Enterprise Gateway for AI Agents](https://medium.com/@deepti.agl2912/snowflake-mcp-the-enterprise-gateway-for-ai-agents-d3b5e13335eb?source=rss-abd297954d5f------2)
+- [Cortex Analyst, Search or Agent?](https://medium.com/@deepti.agl2912/cortex-analyst-search-or-agent-e7702f6776a9?source=rss-abd297954d5f------2)
+- [13 Practical Steps to Build a Data Quality Framework in Snowflake❄️](https://medium.com/@deepti.agl2912/13-practical-steps-to-build-a-data-quality-framework-in-snowflake-%EF%B8%8F-e6edbc272142?source=rss-abd297954d5f------2)
+- [5 Common Mistakes in Data Modeling for OLAP Systems — And How to Fix Them &lpar;The Simple Way&rpar;](https://medium.com/@deepti.agl2912/5-common-mistakes-in-data-modeling-for-olap-systems-and-how-to-fix-them-the-simple-way-da136faabe58?source=rss-abd297954d5f------2)
 <!-- MEDIUM:END -->
 
 <sub>Both lists update themselves every day.</sub>
