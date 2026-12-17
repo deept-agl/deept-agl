@@ -1,0 +1,31 @@
+name: Update latest YouTube videos and Medium articles
+
+on:
+  schedule:
+    - cron: "30 13 * * *"   # every day at 7 PM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Latest YouTube videos
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: YOUTUBE
+          feed_list: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFkHBD6ugQE8ClQ2pEDhj-uw"
+          max_post_count: 5
+          commit_message: "Update latest YouTube videos"
+
+      - name: Latest Medium articles
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: MEDIUM
+          feed_list: "https://medium.com/feed/@deepti.agl2912"
+          max_post_count: 5
+          commit_message: "Update latest Medium articles"
