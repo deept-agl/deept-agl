@@ -32,11 +32,11 @@ I'm a Data Engineer at KPMG India, working mostly on **Snowflake**. On my channe
 
 ### 📺 Latest on YouTube
 <!-- YOUTUBE:START -->
+- [Snowflake Data Engineer Interview Questions &lpar;32 Real Answers&rpar; | Interview Prep #01](https://www.youtube.com/watch?v=ST8l8U0N-sM)
 - [Snowflake Tutorial for Beginners: SnowPro Core + Interview Basics | Fundamentals #01](https://www.youtube.com/watch?v=AdlN2untsZo)
 - [What&#39;s New in Snowflake: 15 Features Explained in 15 Minutes](https://www.youtube.com/watch?v=G_Po-hU7uOo)
 - [Dynamic Tables or Streams? Same Pipeline, Built Twice](https://www.youtube.com/watch?v=ABygqxS-Egw)
 - [S3 to Snowflake Snowpipe Ingestion : Build it in minutes](https://www.youtube.com/watch?v=y021hdT58LU)
-- [Build a dbt Project from Zero Inside Snowflake: Step-by-Step](https://www.youtube.com/watch?v=U6aLYDri1Qs)
 <!-- YOUTUBE:END -->
 
 ### ✍️ Latest on Medium
