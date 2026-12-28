@@ -32,7 +32,7 @@ I'm a Data Engineer at KPMG India, working mostly on **Snowflake**. On my channe
 
 ### 📺 Latest on YouTube
 <!-- YOUTUBE:START -->
-- [Gen AI in Snowflake Explained: Why AI Forgets What You Told It](https://www.youtube.com/watch?v=l8xFg3IogJA)
+- [Generative AI Explained for Data Engineers &lpar;Snowflake Cortex&rpar; | Interview Prep](https://www.youtube.com/watch?v=l8xFg3IogJA)
 - [32 Snowflake Data Engineer Interview Questions YOU MUST KNOW](https://www.youtube.com/watch?v=ST8l8U0N-sM)
 - [Snowflake Tutorial for Beginners: SnowPro Core + Interview Basics | Fundamentals #01](https://www.youtube.com/watch?v=AdlN2untsZo)
 - [What&#39;s New in Snowflake: 15 Features Explained in 15 Minutes](https://www.youtube.com/watch?v=G_Po-hU7uOo)
