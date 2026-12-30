@@ -41,11 +41,11 @@ I'm a Data Engineer at KPMG India, working mostly on **Snowflake**. On my channe
 
 ### ✍️ Latest on Medium
 <!-- MEDIUM:START -->
+- [Snowflake Interview Questions: 5 Follow-Ups That Catch Data Engineers Out](https://medium.com/@deepti.agl2912/snowflake-interview-questions-5-follow-ups-that-catch-data-engineers-out-2d6279011047?source=rss-abd297954d5f------2)
 - [Your 24-Hour Snowflake Role Grant Can Quietly Become Permanent](https://medium.com/@deepti.agl2912/your-24-hour-snowflake-role-grant-can-quietly-become-permanent-e7ab4b009e2b?source=rss-abd297954d5f------2)
 - [Snowflake Cortex AI Functions Lab: Clean a Messy Support Table in Pure SQL](https://medium.com/@deepti.agl2912/snowflake-cortex-ai-functions-lab-clean-a-messy-support-table-in-pure-sql-de96741c4667?source=rss-abd297954d5f------2)
 - [Snowflake New Features 2026: What’s GA vs Preview](https://medium.com/@deepti.agl2912/snowflake-new-features-2026-whats-ga-vs-preview-f89c5fc327d5?source=rss-abd297954d5f------2)
 - [Snowflake MCP: The Enterprise Gateway for AI Agents](https://medium.com/@deepti.agl2912/snowflake-mcp-the-enterprise-gateway-for-ai-agents-d3b5e13335eb?source=rss-abd297954d5f------2)
-- [Cortex Analyst, Search or Agent?](https://medium.com/@deepti.agl2912/cortex-analyst-search-or-agent-e7702f6776a9?source=rss-abd297954d5f------2)
 <!-- MEDIUM:END -->
 
 <sub>Both lists update themselves every day.</sub>
